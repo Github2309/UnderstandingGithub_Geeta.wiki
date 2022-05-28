@@ -6,6 +6,11 @@ TechnicalWriters,Developers,Managers,Admins
 ## How is it Useful
 For people like me who are new to technical writing,it provides a place to learn how and where to begin with some samples.
 Often companies ask to see the sample work done by us.we can create such work here and provide the URL to the companies so that they get an idea of our writing.
+## Information/courses on GIThub
 
+| Certificate | Courses| Remarks|
+---|---|---|
+
+| Udemy | Udemy |Good |
 
 
